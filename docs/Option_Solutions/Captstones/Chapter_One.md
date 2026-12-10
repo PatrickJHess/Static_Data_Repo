@@ -1,4 +1,4 @@
-# ***Solution Capstone: Test Your Intuition With A Few Real-World Twists***
+# **Solution Capstone: Test Your Intuition With A Few Real-World Twists**
 
 # 
 
@@ -71,7 +71,7 @@ def price_european_put_demo(
 z_shared = draw_normals(n_paths=10_000, seed=2026)
 ```
 
-# ***Step 2: Dividends & Carry (1.0 dividend in 0.5 years)***
+# **Step 2: Dividends & Carry (1.0 dividend in 0.5 years)**
 
 ```py
 # Benchmark Call is 14.33 and Put 9.48
@@ -127,7 +127,7 @@ pd.DataFrame(
 
 ---
 
-# ***Step 3*** **Dividends & Early Exercise:**
+# **Step 3: Dividends & Early Exercise:**
 
 ## 
 
@@ -157,7 +157,7 @@ print(f'Exercie Early {call_sim['pv']<=20}')
 
 ---
 
-# ***Step 4*** **Early Exercise of a Put**
+# **Step 4: Early Exercise of a Put**
 
 ```py
 # Calculate the value of the put to $25 (the exercise value)
@@ -179,7 +179,7 @@ print(f'Exercie Early {put_sim['pv']<=15}')
 
 ---
 
-# ***Step 5*** **Bull and Bear Spreads**
+# **Step 5: Bull and Bear Spreads**
 
 ## 
 
@@ -318,7 +318,7 @@ display(df_directional.round(4))
 
 ---
 
-# ***Step 6*** **Implied Repo Rate (IRR) & Contract-to-Linear Pricing:**
+# **Step 6: Implied Repo Rate (IRR) & Contract-to-Linear Pricing:**
 
 **6.1 Put–Call Parity & Financing / Carry (Zero Dividends):** With zero dividends, going long a call and short a put at strike $K$ replicates a linear payoff of $S_T - K$ at expiration, linked by put–call parity:
 
