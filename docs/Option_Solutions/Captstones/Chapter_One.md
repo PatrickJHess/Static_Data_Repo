@@ -2,7 +2,7 @@
 
 # 
 
-# ***Step 1: Useful Functions***
+# **Step 1: Useful Functions**
 
 ```py
 import numpy as np
@@ -22,7 +22,7 @@ def put_payoff(s_T: np.ndarray, strike: float) -> np.ndarray:
 
 def simulate_terminal_lognormal(
    s0: float, sigma: float, T: float, drift: float, z: np.ndarray
-) -> np.ndarray:
+) -> np.ndarray:Solution
    return s0 * np.exp((drift - 0.5 * sigma**2) * T + sigma * np.sqrt(T) * z)
 
 
