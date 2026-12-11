@@ -160,7 +160,7 @@ print(f'Exercie Early {call_sim['pv']<=20}')
 # **Step 4: Early Exercise of a Put**
 
 ```py
-# Calculate the value of the put to $25 (the exercise value)
+# Compare the value of the put to $15 (the exercise value)
 s0=85
 # 4.1 expiration in three months
 T=3/12
